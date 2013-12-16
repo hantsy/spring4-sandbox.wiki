@@ -2,13 +2,13 @@
 
 In Spring 2.x, script language is supported in Spring via the Java scripting engine. 
 
-In Spring 4.0, Groovy is a first class citizen in Spring. Groovy can be used as an alternative for bean definition.  
+In Spring 4.0, Groovy is a first class citizen in Spring. Groovy can be used as an alternative for configuring bean definition.  
 
 ## Groovy DSL bean definition
 
-As a Spring developer, you could be very familiar with XML and annotation for bean definition.
+As a Spring developer, you could be very familiar with XML based or/and Java annotation based bean definition.
 
-An example of XML bean definition.
+The following is an example of XML bean definition.
 
 <pre>
 &lt;jdbc:embedded-database id="dataSource" type="H2">
@@ -40,7 +40,7 @@ An example of XML bean definition.
 &lt;/bean>
 </pre>
 
-The following is the equivalent bean definition based on Java annotation.
+The following is the equivalent bean definition using Java annotation.
 
 <pre>
 @Configuration
@@ -80,7 +80,7 @@ public class JpaConfig {
 }
 </pre>
 
-The following context defines these beans in a Groovy file.
+The following content defines these beans in Groovy DSL way.
 
 <pre>
 import org.apache.commons.dbcp.BasicDataSource
@@ -118,9 +118,9 @@ beans {
  }
 </pre>
 
-If you have some experience of [Grails](http://www.grails.org), you could have recognized this feature is really a copy of Grails *resources.groovy*.
+If you have some experience of [Grails](http://www.grails.org), you could have recognized this feature is similar with the Grails *resources.groovy*.
 
-Add *groovy* dependency in your pom.xml.
+Add *groovy* as a dependency in your Maven pom.xml.
 
 <pre>
 &lt;dependency>
@@ -130,7 +130,7 @@ Add *groovy* dependency in your pom.xml.
 &lt;/dependency>
 </pre>
 
-Write some test codes.
+Now you can write some test codes.
 
 <pre>
 @RunWith(SpringJUnit4ClassRunner.class)
@@ -162,6 +162,12 @@ I've tried to load the Groovy bean definition resource through  `@ContextConfigu
 
 The `Conference`, `ConferenceDao`, `JpaConferneceDaoImpl`, and the CRUD test cases are no difference from my before posts.
 
+In a web application, you can load the Groovy bean configuration in your bootstrap class(`WebApplicationIntializer`) via a Groovy specific `GenericGroovyApplicationContext`.
+
+<pre>
+ApplicationContext ctx=new GenericGroovyApplicationContext("classpath:/com/hantsylabs/example/spring/config/JpaConfigGroovy.groovy");
+</pre>
+
 ##Create Spring Bean in Groovy way
 
 Create a simple `ConferenceService` bean, but use Groovy, put it under *src/main/groovy* folder.
@@ -182,7 +188,7 @@ class ConferenceService {
 }
 </pre>
 
-Declare it as a Spring bean.
+Declare it as a Spring bean in *JpaConfigGroovy.groovy* file.
 
 <pre>
 conferenceService(ConferenceService){
@@ -283,7 +289,7 @@ Groovy files are put in *src/main/groovy*, you need to configure the java compil
 
 *build-helper-maven-plugin* plugin will add *src/main/groovy* as a compilation source folder, and compiler plugin with *groovy-eclipse-compiler* configuration will compile groovy into java classes.
 
-If you are using Eclispe or Spring ToolSuite, do not forget install Grails/Groovy plugin from SpringSource, or download a copy of SpringSource Grails/Groovy Suite for groovy development.
+If you are using Eclispe IDE or Spring ToolSuite, do not forget install Grails/Groovy plugin from [Spring IO](http://www.spring.io), or download a copy of Grails/Groovy Suite for groovy development.
 
 ##Sample codes
 
