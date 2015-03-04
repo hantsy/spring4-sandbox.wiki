@@ -15,6 +15,7 @@ Welcome to the spring4-sandbox wiki!
 * [Spring Caching with EhCache](https://github.com/hantsy/spring4-sandbox/wiki/cache-ehcache)
 * [Spring Caching with Google Guava](https://github.com/hantsy/spring4-sandbox/wiki/cache-guava)
 * [Spring Caching with Gemfire](https://github.com/hantsy/spring4-sandbox/wiki/cache-gemfire)
+* [Spring Caching with JCache](https://github.com/hantsy/spring4-sandbox/wiki/cache-jcache)
 * [Spring Caching with Redis](https://github.com/hantsy/spring4-sandbox/wiki/cache-reids)
 * [Spring Caching with HazelCast](https://github.com/hantsy/spring4-sandbox/wiki/cache-hazelcast)
 * [Spring Caching with Embedded Infinispan](https://github.com/hantsy/spring4-sandbox/wiki/cache-infinispan-embedded)
