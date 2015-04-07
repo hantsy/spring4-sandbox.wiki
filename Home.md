@@ -11,7 +11,7 @@ Welcome to the spring4-sandbox wiki!
 # Caching
 
 
-* [Spring Caching Abstraction](https://github.com/hantsy/spring4-sandbox/wiki/spring-cache)
+* [Spring Caching Abstraction](https://github.com/hantsy/spring4-sandbox/wiki/cache)
 * [Spring Caching with EhCache](https://github.com/hantsy/spring4-sandbox/wiki/cache-ehcache)
 * [Spring Caching with Google Guava](https://github.com/hantsy/spring4-sandbox/wiki/cache-guava)
 * [Spring Caching with Gemfire](https://github.com/hantsy/spring4-sandbox/wiki/cache-gemfire)
