@@ -20,8 +20,7 @@ Welcome to the spring4-sandbox wiki!
 * [Spring Caching with HazelCast](https://github.com/hantsy/spring4-sandbox/wiki/cache-hazelcast)
 * [Spring Caching with Embedded Infinispan](https://github.com/hantsy/spring4-sandbox/wiki/cache-infinispan-embedded)
 * [Spring Caching with Remote Infinispan](https://github.com/hantsy/spring4-sandbox/wiki/cache-infinispan-remote)
-
-[Spring JCache Support](https://github.com/hantsy/spring4-sandbox/wiki/jcache)
+* [Spring JCache Support](https://github.com/hantsy/spring4-sandbox/wiki/jcache)
 
 # Misc
 
